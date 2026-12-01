@@ -3,8 +3,8 @@ jogo = "Bem - vindos ao JOKENPO 🕹️| ✂️| 📋"
 iniciar_jogo = "Menu do jogo JOKENPO 🕹️"
 
 op1 = "Pedra = 1"
-op2 = "Tesoura = 2"
-op3 = "Papel = 3"
+op2 = "Papel = 2"
+op3 = "Tesoura = 3"
 
 
 nome = str(input("Para iniciar a partida, digite seu nome: "))
