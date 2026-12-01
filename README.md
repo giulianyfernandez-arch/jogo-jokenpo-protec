@@ -14,7 +14,7 @@ O objetivo é praticar os conceitos fundamentais da linguagem Python, utilizando
 - **<font color="black">Estefany Costa</font>**
 - **<font color="black">Jacqueline Maria</font>**
 - **<font color="black">Kauane Bonifacio</font>**
-- **<font color="black">Giuliany Fernandez</font>**
+- **<font color="black">Giuliany Fernandes</font>**
 
 ## 🚀 Funcionalidades
 
