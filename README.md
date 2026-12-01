@@ -1,46 +1,63 @@
-# Jokenpo 🪨📄✂️
+<img src="https://media.istockphoto.com/id/1829737672/pt/vetorial/hands-playing-rock-paper-scissors.jpg?s=612x612&w=0&k=20&c=St6Sg5cDQr7mjfMVnGqb8RE0HzBjZdmsPyiH02fy0mk=" alt="Cabeçalho" />
 
-Jogo de pedra, papel e tesoura contra o computador, executado no terminal.
 
-## Objetivo
-Vencer 3 rodadas antes do computador (melhor de 5).
+## 🎮 Jokenpo - Pedra, Papel e Tesoura
+
+## 📌 Sobre o projeto
+
+ Este projeto consiste no desenvolvimento de um jogo de Jokenpô (Pedra, Papel e Tesoura), criado em Python e executado diretamente pelo terminal.
+O objetivo é praticar os conceitos fundamentais da linguagem Python, utilizando estruturas condicionais, estruturas de repetição, funções e listas.
 
 ## Integrantes
-- Giuliany
-- Estefany
-- Jacqueline
-- Anna
 
-## Regras
-- 🪨 Pedra vence ✂️ Tesoura, ✂️ Tesoura vence 📄 Papel e 📄 Papel vence 🪨 Pedra.
-- Jogadas iguais dão empate, que não conta como vitória.
-- Ganha a partida quem vencer 3 rodadas.
+- **<font color="black">Anna Beatriz</font>**
+- **<font color="black">Estefany Costa</font>**
+- **<font color="black">Jacqueline Maria</font>**
+- **<font color="black">Kauane Bonifacio</font>**
+- **<font color="black">Giuliany Fernandez</font>**
 
-## Como executar
-É preciso ter o Python 3.10 ou superior (por causa do `match case`).
+## 🚀 Funcionalidades
 
-    python main.py
+- Exibição de menu inicial;
+- Cadastro do nome do jogador;
+- Escolha entre Pedra, Papel ou Tesoura;
+- Validação das opções escolhidas;
+- Comparação entre a escolha do jogador e a do computador;
+- Identificação de vitória, derrota ou empate;
+- Contabilização dos resultados;
+- Armazenamento do histórico das rodadas;
+- Exibição do placar final;
+- Opção para jogar novamente ou sair.
 
-No Linux ou macOS, use `python3 main.py`.
+## 🛠️ Tecnologias utilizadas
 
-## Funcionalidades
-- Menu: iniciar jogo, consultar regras, consultar resultados e sair.
-- Identificação do jogador pelo nome.
-- Validação das opções digitadas.
-- Sorteio da jogada do computador.
-- Placar de vitórias, derrotas e empates.
-- Histórico das rodadas e resultados das partidas em listas.
-- Possibilidade de jogar novamente sem reiniciar o programa.
+- Python | 💻 🐍 </>
 
-## Exemplo de uso
-    Escolha: 1 - 🪨 Pedra | 2 - 📄 Papel | 3 - ✂️ Tesoura | 0 - Desistir
-    Sua opção: 1
-    Rodada 1: 🪨 Pedra x ✂️ Tesoura = Vitória
-    Placar: Ana 1 x 0 Computador | Empates: 0
+## ▶️ Como executar o projeto
 
-## Conceitos aplicados
-Entrada de dados, operadores, if/elif/else, match case, while, while True, for, listas, dicionário e funções.
+1. Faça o download ou clone este repositório.
+2. Abra a pasta do projeto no terminal.
+3. Execute o comando:
 
-## Limitações conhecidas
-- Os resultados são apagados quando o programa é fechado.
-- Apenas um jogador por partida, contra o computador.
+```bash
+python jokenpo.py
+```
+
+## 📚 Conceitos de Python aplicados
+
+- Variáveis;
+- Listas;
+- Funções (`def`);
+- Estruturas condicionais (`if`, `elif` e `else`);
+- Estruturas de repetição (`while` e `for`);
+- Estrutura de seleção (`match/case`);
+- Validação de dados;
+- Manipulação de listas.
+
+## 👩‍💻 Projeto acadêmico
+
+Desenvolvido como atividade prática durante o curso Técnico em Desenvolvimento de Sistemas.
+
+
+
+**Projeto Jokenpo — Pedra, Papel e Tesoura.**
